@@ -131,3 +131,9 @@ python3 src/train.py
 --seed INT            Random seed (default: 42)
 --show                Display matplotlib figures interactively
 ```
+
+## License
+
+- **Code, Notebooks, Scripts, and Report**: Licensed under the [MIT License](LICENSE) (`Copyright (c) 2025 Christian Pizzuti`).
+- **Dataset (`dataset/`)**: The `96x96` RGB frames were generated from the [Gymnasium Box2D CarRacing](https://gymnasium.farama.org/environments/box2d/car_racing/) environment and distributed as part of the *Machine Learning (2024/25)* coursework by Prof. Luca Iocchi. The dataset is not covered by the MIT License and is included solely for educational and reproducibility purposes.
+
