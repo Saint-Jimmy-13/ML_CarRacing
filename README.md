@@ -41,7 +41,7 @@ Summary from `results/metrics.json` (`seed=42`):
 | **Approach #1 (Simple CNN)** | `lr=1e-3, dropout=0.3, l2_reg=1e-4` | **0.6526** | 0.3933 | **0.4540** | 0.4104 |
 | **Approach #2 (AlexNet-Like)** | `lr=1e-4, dropout=0.3, use_sgd=True` | 0.6464 | **0.4043** | 0.4529 | **0.4134** |
 
-> **Note:** Both architectures perform strongly on majority classes (`Gas`, `Steer right`, `Steer left`) while struggling with the severely underrepresented `Brake` class (`369` training / `39` test samples). `docs/report.pdf` preserves the original academic report submitted for the course, whereas `src/`, `notebooks/`, and `results/` reflect the cleaned codebase and refreshed post-fix run.
+> **Note:** Both architectures perform strongly on majority classes (`Gas`, `Steer right`, `Steer left`) while struggling with the severely underrepresented `Brake` class (`369` training / `39` test samples). See [docs/report.pdf](docs/report.pdf) for the full project report.
 
 | Metrics Comparison | Sample Predictions |
 | :---: | :---: |
