@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Saved model weights / checkpoints
+*.h5
+*.keras
+*.ckpt
+saved_models/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

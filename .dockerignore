@@ -1,0 +1,8 @@
+.git/
+__pycache__/
+*.pyc
+.pytest_cache/
+dataset/
+docs/
+results/
+.ipynb_checkpoints/
