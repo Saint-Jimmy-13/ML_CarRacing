@@ -16,7 +16,7 @@ DOCKER_ARGS=(
 )
 
 if [ $# -eq 0 ]; then
-  exec docker run -it "${DOCKER_ARGS[@]}" -p 8888:8888 "${IMAGE_NAME}"
+  exec docker run -it "${DOCKER_ARGS[@]}" -p 127.0.0.1:8888:8888 "${IMAGE_NAME}"
 else
   exec docker run "${DOCKER_ARGS[@]}" "${IMAGE_NAME}" "$@"
 fi

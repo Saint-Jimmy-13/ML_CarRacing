@@ -28,7 +28,7 @@ def _finalize_figure(fig: plt.Figure, output_path: Optional[Path], show: bool) -
 
 
 def evaluate_model(model: tf.keras.Model, dataset: tf.data.Dataset, class_names: List[str]) -> Dict[str, Any]:
-    """Evaluate a compiled Keras model in a single pass and compute test metrics."""
+    """Evaluate a compiled Keras model on `dataset` and compute test metrics."""
     loss, acc = model.evaluate(dataset, verbose=0)
 
     all_preds = []
